@@ -17,8 +17,8 @@ const ShowProduct = ({product}) => {
           <p>Made By: {material}</p>
         </div>
         <div className='flex justify-between mt-5'>
-          <button className='bg-[#00eeff] text-[1.25rem] px-3 py-1 font-semibold rounded-md text-[#fff]'><span className='text-[#f00303]'>$</span> {price}</button>
-          <button className='bg-[#00eeff] text-[1.25rem] px-3 py-1 font-semibold rounded-md text-[#fff]'>Buy Now</button>
+          <button className='bg-[#CEFAFE] text-[1.25rem] px-3 py-1 font-semibold rounded-md text-[#0092B8]'><span className='text-[#0092B8]'>$</span> {price}</button>
+          <button className='bg-[#0092B8] text-[1.25rem] px-3 py-1 font-semibold rounded-md text-[#fff]'>View Deatails</button>
         </div>
        </div>
   </div>

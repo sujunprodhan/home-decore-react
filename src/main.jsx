@@ -1,13 +1,15 @@
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
 import './index.css'
-import { Children } from 'react';
 import { createBrowserRouter, RouterProvider } from 'react-router';
 import Roots from './Roots/Roots';
-import Home from './assets/Pages/Home';
-import About from './assets/Pages/About';
-import Product from './assets/Pages/Product';
-import Wishlist from './assets/Pages/Wishlist';
+import Home from './Pages/Home'
+import About from './Pages/About'
+import Product from './Pages/Product'
+import Wishlist from './Pages/Wishlist'
+import ProductDetails from './Pages/ProductDetails'
+
+
 
 const router = createBrowserRouter([
   {
@@ -17,7 +19,6 @@ const router = createBrowserRouter([
       {
         path:'/',
         element:<Home/>,
-        loader: ()=> fetch('./furniture.json')
       },
       {
         path:'/about',
@@ -25,11 +26,15 @@ const router = createBrowserRouter([
       },
       {
         path:'/product',
-        element:<Product/>
+        element:<Product/>,
       },
       {
         path:'/Wishlist',
         element:<Wishlist/>
+      },
+      {
+        path:'/productdetails/:id',
+        element:<ProductDetails/>
       }
     ]
   },

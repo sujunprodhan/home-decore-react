@@ -1,7 +1,9 @@
 import React from 'react';
+import Product from './Product';
+import { Link } from 'react-router';
 
 const FurnitureCard = ({ product }) => {
-  const {name, category, material, image, price} = product;
+  const {name, category, material, image, price, id} = product;
 
   return <div>
     <div className='border border-gray-300 p-5 rounded-md mb-20 shadow-md '>
@@ -16,8 +18,8 @@ const FurnitureCard = ({ product }) => {
           <p>Made By: {material}</p>
         </div>
         <div className='flex justify-between mt-5'>
-          <button className='bg-[#00eeff] text-[1.25rem] px-3 py-1 font-semibold rounded-md text-[#fff]'><span className='text-[#f00303]'>$</span> {price}</button>
-          <button className='bg-[#00eeff] text-[1.25rem] px-3 py-1 font-semibold rounded-md text-[#fff]'>Buy Now</button>
+          <button className='bg-[#CEFAFE] text-[1.25rem] px-3 py-1 font-semibold rounded-md text-[#0092B8]'><span className='text-[#0092B8]'>$</span> {price}</button>
+          <Link to={`productdetails/${id}`} className='bg-[#0092B8] text-[1.25rem] px-3 py-1 font-semibold rounded-md text-[#fff]'>View Details</Link>
         </div>
        </div>
   </div>;

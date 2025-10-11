@@ -6,6 +6,7 @@ const useProduct = () => {
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState(null)
 
+
   useEffect(()=>{
     axios('/furniture.json') 
     .then(data => setProduct(data.data))
